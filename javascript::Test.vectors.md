@@ -3,6 +3,8 @@
 
 [A-href-Hierarchical-DotDot](..alert(1);)
 
+[A-href-Hierarchical-DotSlash](./alert(1);)
+
 [A-href-Hierarchical-DotSlashDotDotSlash](./../alert(1);)
 
 [A-href-Extname](alert(document.location);)
