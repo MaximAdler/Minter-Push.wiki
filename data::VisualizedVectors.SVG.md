@@ -1,0 +1,8 @@
+IMG-src-Hierarchical-Dot
+![IMG-src-Hierarchical-Dot](.image/svg+xml;base64,PHN2ZyB4PSI1MCIgeT0iNTAiIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiPjxyZWN0IHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgZmlsbD0iZ3JlZW4iIC8+PC9zdmc+)
+
+IMG-src-Hierarchical-DotDot
+![IMG-src-Hierarchical-DotDot](..image/svg+xml;base64,PHN2ZyB4PSI1MCIgeT0iNTAiIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiPjxyZWN0IHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgZmlsbD0iZ3JlZW4iIC8+PC9zdmc+)
+
+IMG-src-Hierarchical-DotSlashDotDotSlash
+![IMG-src-Hierarchical-DotSlashDotDotSlash](./../image/svg+xml;base64,PHN2ZyB4PSI1MCIgeT0iNTAiIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiPjxyZWN0IHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgZmlsbD0iZ3JlZW4iIC8+PC9zdmc+)
